@@ -72,6 +72,26 @@
 					<Anchor point="TOP" relativeTo="$parent"></Anchor>
 				</Anchors>
 			</FontString>
+			<FontString name="comix_options_aaa_text1" inherits="GameFontNormalSmall" text="由乌龟服·拉风服务器《致敬魔兽二十年》公会">
+				<Anchors>
+					<Anchor point="BOTTOMLEFT" relativeTo="$parent">
+						<Offset>
+							<AbsDimension x="20" y="105" />
+						</Offset>
+					</Anchor>
+				</Anchors>
+				<Color r="1" g="1" b="1" a="1"/>
+			</FontString>
+			<FontString name="comix_options_aaa_text2" inherits="GameFontNormalSmall" text="【迪恩温彻斯特】汉化并优化。">
+				<Anchors>
+					<Anchor point="BOTTOMLEFT" relativeTo="$parent">
+						<Offset>
+							<AbsDimension x="20" y="92" />
+						</Offset>
+					</Anchor>
+				</Anchors>
+				<Color r="1" g="1" b="1" a="1"/>
+			</FontString>
 		</Layer>
 	</Layers>
     <Scripts>
@@ -156,6 +176,14 @@
          comix_options_enable_nightfallautotargetText:SetText(L("enable_nightfallautotarget"));
          comix_options_enable_finishenabledText:SetText(L("enable_finishenabled"));
          comix_options_enable_critgapText:SetText(L("enable_critgap"));
+         Comix_AdvancedButton:SetText(L("btn_more"));
+         comix_options_reporthug:SetText(L("btn_reporthug"));
+         comix_options_showhug:SetText(L("btn_showhug"));
+         comix_options_clearhug:SetText(L("btn_clearhug"));
+         comix_options_create:SetText(L("btn_create"));
+         comix_options_pic:SetText(L("btn_pic"));
+         comix_options_ok_button:SetText(L("btn_ok"));
+         comix_options_cancel_button:SetText(L("btn_cancel"));
          comix_advanced_options_frame:Hide();
       </OnLoad>
       <OnDragStart>
@@ -479,6 +507,7 @@
           </OnClick>
         </Scripts>
       </Button>
+
    <Frame name="comix_advanced_options_frame" hidden="false" movable="true">
      <Size><AbsDimension x="210" y="400"/></Size>
       <Anchors>
